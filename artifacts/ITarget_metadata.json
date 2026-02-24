@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "depositETH",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"attacks/OnlyWhalesAttack.sol": "ITarget"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"attacks/OnlyWhalesAttack.sol": {
+			"keccak256": "0xc9102b909dee536c8130691db34f7dfb16aead0339229c5aff0e21ea5b35edfd",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b07d861f418a0c5d52086bf41b484ce7a4062bb5c050b005c3e4f437d976a82d",
+				"dweb:/ipfs/QmRoub9dfxv2pTqvG35bYb9uiqcFZFFuDVZcmTSAn17NzW"
+			]
+		}
+	},
+	"version": 1
+}
